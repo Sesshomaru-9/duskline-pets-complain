@@ -10,7 +10,7 @@ If the output directory cannot be written, exits 0 in a controlled way.
 import os
 import sys
 
-ENTRY = "You trap me in your lap, call it quality time, then show me photos of other cats."
+ENTRY = "You call it cuddling. I call it being held hostage while you show me photos of other cats."
 
 
 def main() -> int:

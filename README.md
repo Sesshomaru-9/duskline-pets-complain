@@ -6,7 +6,7 @@ in a cat's voice, complaining about its human.
 
 ## The entry
 
-> You trap me in your lap, call it quality time, then show me photos of other cats.
+> You call it cuddling. I call it being held hostage while you show me photos of other cats.
 
 `main.py` (Python 3.13 stdlib only) writes exactly that line to
 `$MAKEFUN_OUTPUT_DIR/entry.txt`.
